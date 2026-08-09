@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c7i1pkmfv6u2f"]
+
+[ext_resource type="Script" uid="uid://cptfd2e6tra45" path="res://src/entities/meteor/meteor.gd" id="1_32ck5"]
+[ext_resource type="Texture2D" uid="uid://cvr7attodtla2" path="res://assets/art/meteor.png" id="1_daioi"]
+
+[node name="Meteor" type="Area2D" unique_id=1127092202]
+position = Vector2(2, -2)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_32ck5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2101116185]
+texture = ExtResource("1_daioi")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1519479788]
+polygon = PackedVector2Array(-34, -42, -51, 10, -22, 42, 11, 30, 34, 33, 50, -1, 23, -42)

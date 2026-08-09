@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://coatse0jvn13q"]
+
+[ext_resource type="Script" uid="uid://cbhb2shuawv54" path="res://src/level/level.gd" id="1_af42n"]
+[ext_resource type="Texture2D" uid="uid://dmkp8bs15buwk" path="res://assets/art/background.png" id="1_la7um"]
+[ext_resource type="PackedScene" uid="uid://cacwq3cmh8pee" path="res://src/entities/ship/ship.tscn" id="2_xv147"]
+[ext_resource type="FontFile" uid="uid://bmueio7c2gmqc" path="res://assets/fonts/Kenney Pixel.ttf" id="3_5vox1"]
+[ext_resource type="StyleBox" uid="uid://cr2lofku8o37k" path="res://src/resources/score_borders.tres" id="4_ob0n7"]
+[ext_resource type="AudioStream" uid="uid://b3hwkrufwpr7q" path="res://assets/sounds/laser.ogg" id="4_w7y1s"]
+[ext_resource type="AudioStream" uid="uid://bamciag44eghl" path="res://assets/sounds/explosion.wav" id="5_5vox1"]
+[ext_resource type="AudioStream" uid="uid://omgeb43mnhcm" path="res://assets/sounds/music.wav" id="6_ob0n7"]
+
+[node name="Level" type="Node2D" unique_id=94522194]
+script = ExtResource("1_af42n")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1323613398]
+modulate = Color(0.45, 0.45, 0.45, 1)
+z_index = -10
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("1_la7um")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=196861728]
+
+[node name="SurviveScoreLabel" type="Label" parent="UI" unique_id=1099471109]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -88.0
+offset_top = -104.0
+offset_right = 88.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_5vox1")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = ExtResource("4_ob0n7")
+text = "SCORE: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MeteorDestroyScoreLabel" type="Label" parent="UI" unique_id=1226714281]
+offset_left = 32.0
+offset_top = 40.0
+offset_right = 378.0
+offset_bottom = 92.0
+theme_override_fonts/font = ExtResource("3_5vox1")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("4_ob0n7")
+text = "METEORS DESTROYED: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ship" parent="." unique_id=840116044 instance=ExtResource("2_xv147")]
+position = Vector2(640, 600)
+
+[node name="MeteorSpawners" type="Node2D" parent="." unique_id=724684592]
+
+[node name="Spawn1" type="Marker2D" parent="MeteorSpawners" unique_id=191310725]
+position = Vector2(128, -64)
+
+[node name="Spawn2" type="Marker2D" parent="MeteorSpawners" unique_id=161833516]
+position = Vector2(256, -64)
+
+[node name="Spawn3" type="Marker2D" parent="MeteorSpawners" unique_id=1482136567]
+position = Vector2(448, -64)
+
+[node name="Spawn4" type="Marker2D" parent="MeteorSpawners" unique_id=1979394884]
+position = Vector2(640, -64)
+
+[node name="Spawn5" type="Marker2D" parent="MeteorSpawners" unique_id=245539067]
+position = Vector2(832, -64)
+
+[node name="Spawn6" type="Marker2D" parent="MeteorSpawners" unique_id=734455639]
+position = Vector2(1024, -64)
+
+[node name="Spawn7" type="Marker2D" parent="MeteorSpawners" unique_id=233019597]
+position = Vector2(1152, -64)
+
+[node name="MeteorSpawnerTimer" type="Timer" parent="." unique_id=1505428295]
+autostart = true
+
+[node name="ScoreTimer" type="Timer" parent="." unique_id=481720922]
+autostart = true
+
+[node name="LaserAudio" type="AudioStreamPlayer" parent="." unique_id=1086660726]
+stream = ExtResource("4_w7y1s")
+volume_db = -15.0
+
+[node name="ExplosionAudio" type="AudioStreamPlayer" parent="." unique_id=188779632]
+stream = ExtResource("5_5vox1")
+volume_db = -15.0
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=2059049000]
+stream = ExtResource("6_ob0n7")
+volume_db = -25.0
+autoplay = true

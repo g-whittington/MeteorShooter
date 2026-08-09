@@ -1,0 +1,226 @@
+[gd_scene format=3 uid="uid://no1ghe1ftjaf"]
+
+[ext_resource type="Script" uid="uid://fpuytfkujcnu" path="res://src/ui/main_menu/main_menu.gd" id="1_qih7g"]
+[ext_resource type="Texture2D" uid="uid://dmkp8bs15buwk" path="res://assets/art/background.png" id="2_trojk"]
+[ext_resource type="Texture2D" uid="uid://b0sjwjrhpdk65" path="res://assets/art/ship.png" id="3_pcnhv"]
+[ext_resource type="Texture2D" uid="uid://cltfmnu8kdqux" path="res://assets/art/laser.png" id="4_tq0t4"]
+[ext_resource type="Texture2D" uid="uid://cvr7attodtla2" path="res://assets/art/meteor.png" id="5_gspyl"]
+[ext_resource type="FontFile" uid="uid://bmueio7c2gmqc" path="res://assets/fonts/Kenney Pixel.ttf" id="6_wki7v"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8v6np"]
+bg_color = Color(0, 0.5, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3r2qf"]
+bg_color = Color(0, 0, 0.5, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6dxno"]
+bg_color = Color(0.5, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ut4k"]
+bg_color = Color(0.5137255, 0.3764706, 0.28627452, 1)
+
+[node name="MainMenu" type="Control" unique_id=1317538242]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qih7g")
+
+[node name="Background" type="TextureRect" parent="." unique_id=362326629]
+modulate = Color(0.4509804, 0.4509804, 0.4509804, 1)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_trojk")
+
+[node name="Ship" type="TextureRect" parent="." unique_id=2030043923]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 544.0
+offset_right = 259.0
+offset_bottom = 619.0
+rotation = 1.3089969
+texture = ExtResource("3_pcnhv")
+
+[node name="Lasers" type="Node" parent="." unique_id=678529381]
+
+[node name="Laser1" type="TextureRect" parent="Lasers" unique_id=1342406310]
+offset_left = 304.0
+offset_top = 552.0
+offset_right = 344.0
+offset_bottom = 606.0
+rotation = 1.3089969
+texture = ExtResource("4_tq0t4")
+stretch_mode = 2
+
+[node name="Laser2" type="TextureRect" parent="Lasers" unique_id=1898163289]
+offset_left = 488.0
+offset_top = 496.00003
+offset_right = 528.0
+offset_bottom = 550.0
+rotation = 1.3089969
+texture = ExtResource("4_tq0t4")
+stretch_mode = 2
+
+[node name="Laser3" type="TextureRect" parent="Lasers" unique_id=2030750614]
+offset_left = 640.0
+offset_top = 456.00006
+offset_right = 680.0
+offset_bottom = 510.00006
+rotation = 1.3089969
+texture = ExtResource("4_tq0t4")
+stretch_mode = 2
+
+[node name="Meteors" type="Node" parent="." unique_id=499785233]
+
+[node name="Meteor1" type="TextureRect" parent="Meteors" unique_id=344590122]
+offset_left = 192.0
+offset_top = 376.0
+offset_right = 293.0
+offset_bottom = 460.0
+texture = ExtResource("5_gspyl")
+
+[node name="Meteor2" type="TextureRect" parent="Meteors" unique_id=2034184031]
+offset_left = 56.0
+offset_top = 40.0
+offset_right = 157.0
+offset_bottom = 124.0
+texture = ExtResource("5_gspyl")
+
+[node name="Meteor3" type="TextureRect" parent="Meteors" unique_id=1410565152]
+offset_left = 840.0
+offset_top = 568.0
+offset_right = 941.0
+offset_bottom = 652.0
+texture = ExtResource("5_gspyl")
+
+[node name="Meteor4" type="TextureRect" parent="Meteors" unique_id=818614920]
+offset_left = 1088.0
+offset_top = 424.0
+offset_right = 1189.0
+offset_bottom = 508.0
+texture = ExtResource("5_gspyl")
+
+[node name="Meteor5" type="TextureRect" parent="Meteors" unique_id=1265452827]
+offset_left = 1080.0
+offset_top = 80.0
+offset_right = 1181.0
+offset_bottom = 164.0
+texture = ExtResource("5_gspyl")
+
+[node name="Meteor6" type="TextureRect" parent="Meteors" unique_id=1973472085]
+offset_left = 248.0
+offset_top = 176.0
+offset_right = 349.0
+offset_bottom = 260.0
+texture = ExtResource("5_gspyl")
+
+[node name="TitleLabel" type="Label" parent="." unique_id=398689689]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -248.0
+offset_top = -232.0
+offset_right = 244.0
+offset_bottom = -160.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_wki7v")
+theme_override_font_sizes/font_size = 96
+text = "METEOR SHOOTER"
+
+[node name="SelectLabel" type="Label" parent="." unique_id=2028788972]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -168.0
+offset_top = -100.0
+offset_right = 175.0
+offset_bottom = -70.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_wki7v")
+theme_override_font_sizes/font_size = 40
+text = "Select a difficulty to start"
+
+[node name="DifficultyOptions" type="Node" parent="." unique_id=641403123]
+
+[node name="EasyButton" type="Button" parent="DifficultyOptions" unique_id=1488614461]
+custom_minimum_size = Vector2(128, 32)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -232.0
+offset_top = 8.0
+offset_right = -104.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_wki7v")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_8v6np")
+text = "Easy"
+
+[node name="MediumButton" type="Button" parent="DifficultyOptions" unique_id=1937004352]
+custom_minimum_size = Vector2(128, 32)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = 8.0
+offset_right = 64.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("6_wki7v")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_3r2qf")
+text = "Medium"
+
+[node name="HardButton" type="Button" parent="DifficultyOptions" unique_id=1702460791]
+custom_minimum_size = Vector2(128, 32)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 104.0
+offset_top = 8.0
+offset_right = 232.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("6_wki7v")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_6dxno")
+text = "Hard"
+
+[node name="QuitButton" type="Button" parent="." unique_id=959611516]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -64.0
+offset_top = 152.0
+offset_right = 64.0
+offset_bottom = 184.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ut4k")
+text = "Quit"

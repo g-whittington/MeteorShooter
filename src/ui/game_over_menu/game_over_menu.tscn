@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://b8yycffkad8v4"]
+
+[ext_resource type="FontFile" uid="uid://bmueio7c2gmqc" path="res://assets/fonts/Kenney Pixel.ttf" id="1_6r445"]
+[ext_resource type="Script" uid="uid://dh3nmoj0fbi7p" path="res://src/ui/game_over_menu/game_over_menu.gd" id="1_56n2u"]
+[ext_resource type="PackedScene" uid="uid://no1ghe1ftjaf" path="res://src/ui/main_menu/main_menu.tscn" id="2_67j8x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13xlj"]
+bg_color = Color(0.84313726, 0.84313726, 0.84313726, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8e1ac"]
+bg_color = Color(0.87058824, 0.3254902, 0.17254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_um73l"]
+bg_color = Color(0.5137255, 0.3764706, 0.28627452, 1)
+
+[node name="GameOverMenu" type="Control" unique_id=457138031]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_56n2u")
+
+[node name="Background" type="Panel" parent="." unique_id=1909758138]
+modulate = Color(1, 1, 1, 0.78431374)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -225.0
+offset_right = 200.0
+offset_bottom = 225.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_13xlj")
+
+[node name="GameOverLabel" type="Label" parent="Background" unique_id=1882213494]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -104.0
+offset_top = 33.0
+offset_right = 104.0
+offset_bottom = 81.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_6r445")
+theme_override_font_sizes/font_size = 80
+text = "Game Over"
+
+[node name="CurrentScoreLabel" type="Label" parent="Background" unique_id=530839832]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -104.0
+offset_right = 94.0
+offset_bottom = -68.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.87058824, 0.3254902, 0.17254902, 1)
+theme_override_fonts/font = ExtResource("1_6r445")
+theme_override_font_sizes/font_size = 48
+text = "Your Score: 0"
+
+[node name="MeteorsDestroyedLabel" type="Label" parent="Background" unique_id=1339553650]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -48.0
+offset_right = 164.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.5137255, 0.3764706, 0.28627452, 1)
+theme_override_fonts/font = ExtResource("1_6r445")
+theme_override_font_sizes/font_size = 48
+text = "Meteors Destroyed: 0"
+
+[node name="HighScoreLabel" type="Label" parent="Background" unique_id=1987877667]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = 16.0
+offset_right = 128.0
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.7490196, 0.6, 0, 1)
+theme_override_fonts/font = ExtResource("1_6r445")
+theme_override_font_sizes/font_size = 64
+text = "High Score: 0"
+
+[node name="RetryButton" type="Button" parent="Background" unique_id=936433359]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = -73.0
+offset_right = 192.0
+offset_bottom = -41.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_8e1ac")
+text = "Retry"
+
+[node name="QuitButton" type="Button" parent="Background" unique_id=827486614]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -192.0
+offset_top = -73.0
+offset_right = -64.0
+offset_bottom = -41.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_um73l")
+text = "Quit"
