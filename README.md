@@ -8,7 +8,9 @@ Survive Through the Asteroid Belt
 
 ## How to Play
 
-Select your difficulty to start that game. Harder difficulties spawn meteors faster
+Select your difficulty to start that game. 
+
+Harder difficulties spawn meteors faster
 
 The player ship follows the cursor
 
